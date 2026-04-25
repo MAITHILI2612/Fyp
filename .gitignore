@@ -1,0 +1,6 @@
+data/
+checkpoints/
+experiments/*/checkpoints/
+*.pth
+__pycache__/
+.vs/
